@@ -19,9 +19,7 @@ A Retrieval-Augmented Generation (RAG) web application built with Python, Stream
 - **Embeddings:** `sentence-transformers/all-MiniLM-L6-v2`
 - **Vector Store:** `faiss-cpu`
 - **LLM:** `gemini-3.5-flash-lite` (`google-genai`)
-
-  Live App: rag-doc-app-kfdqbqo5gtdugcjrcfxaiv.streamlit.app
-
+  
 ## Project Structure
 ```text
 rag-doc-qa/
